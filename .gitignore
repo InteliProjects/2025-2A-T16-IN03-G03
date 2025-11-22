@@ -1,0 +1,49 @@
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Data files (if not intended for version control)
+*.csv
+*.json
+*.parquet
+*.pkl
+*.hdf5
+*.xlsx
+*.xls
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDE-specific files (e.g., VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+
+# Output files
+output/
+results/
+
+# Mac thing
+.DS_Store
+
+
+# Project-specific data files
+data/
+SERVICE_ORDER_BASE.xlsx
+SERVICE_ORDER_BASE_clean_complete.xlsx
+code_name_mappings.json
